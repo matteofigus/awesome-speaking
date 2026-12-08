@@ -57,6 +57,7 @@ A collection of awesome resources about public speaking. Please read the [contri
 * [Irongeek](https://www.irongeek.com/) - A collection of information security talks.
 * [Words to Time](https://wordstotime.com/) - Calculates how long a speech will take to present based on the number of words.
 * [speaking.app](https://speaking.app/) - AI speech practice with feedback on pacing, filler words, structure, and clarity.
+* [ShortConvos](https://shortconvos.com/) - Practice unscripted 60-second real-life conversations live on your mic (interviews, negotiations, awkward nos, small talk) plus a 15-second voice check.
 
 # LICENSE
 [MIT](LICENSE.md)
